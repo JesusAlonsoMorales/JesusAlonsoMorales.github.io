@@ -118,8 +118,9 @@
         </p>
         <p>
           Ahora llevo esa visión de negocio al dato: modelado, automatización y programación
-          para que la información llegue lista a quien decide. Estoy terminando un
-          <strong>Máster en Data Analytics</strong> (finalización: diciembre de 2026).
+          para que la información llegue lista a quien decide. Acabo de terminar el
+          <strong>Máster en Data Analytics</strong> (Escuela PontIA, 2026) con un proyecto final de
+          benchmarking de precios de Mercadona (<a href="#proyecto-jupiter">ver proyecto</a>).
         </p>
       </div>
 
@@ -165,6 +166,8 @@
         <span class="tag">SAP</span>
         <span class="tag">Oracle Primavera P6</span>
         <span class="tag">Salesforce</span>
+        <span class="tag">TypeScript (visuales de Power BI)</span>
+        <span class="tag">Web scraping</span>
         <span class="tag">Estadística / ML</span>
       </div>
     </div>
@@ -178,6 +181,76 @@
     </div>
 
     <div class="projects">
+
+      <article class="project-card project-card-wide reveal" id="proyecto-jupiter">
+        <div class="project-top">
+          <span class="project-icon">🛒</span>
+          <span class="status-pill status-pill-done">Proyecto final de máster · 2026</span>
+        </div>
+        <h3>Proyecto Júpiter — Mercadona frente a Carrefour, Dia y Consum</h3>
+        <div class="project-split">
+          <div class="project-split-text">
+            <p>
+              Proyecto final del Máster en Data Analytics, en equipo de 4. Mercadona sospecha que su
+              subida de precios le hace perder clientes: comparamos <strong>precio, surtido y marca
+              propia</strong> frente a Carrefour, Dia y Consum (histórico 2021-22 y datos propios de
+              2026) para responder a 9 preguntas de negocio.
+            </p>
+            <p>
+              <strong>Mi parte:</strong> lideré el web scraping de Carrefour, la limpieza (7.248 precios
+              y unidades corregidos) y la <strong>categorización común</strong> entre cadenas: una cascada
+              de reglas con un clasificador Naive Bayes y umbrales validados, con un 96–100&nbsp;% de
+              acierto en una muestra revisada a mano. También las medidas DAX, comprobadas contra Python,
+              y la app «Haz tu compra»: un <strong>visual propio de Power BI en TypeScript</strong> que
+              calcula una cesta en las cuatro cadenas.
+            </p>
+            <p>
+              <strong>Conclusión:</strong> el precio no explica la fuga de clientes. Mercadona es la más
+              barata en 18 de 20 comparaciones de categoría; el riesgo está en la marca blanca de Dia y
+              Consum y en un surtido más corto.
+            </p>
+          </div>
+          <figure class="index-chart" aria-label="Índice de precios de septiembre de 2026, Mercadona = 100">
+            <p class="index-chart-title">Índice de precios · sep. 2026 <span>Mercadona = 100</span></p>
+            <div class="index-row" title="Mercadona: 100 (base)">
+              <span class="index-name">Mercadona</span>
+              <span class="index-track"><span class="index-bar index-bar-base" style="width:59.2%"></span></span>
+              <span class="index-value">100</span>
+            </div>
+            <div class="index-row" title="Dia: 124 (+24 % frente a Mercadona)">
+              <span class="index-name">Dia</span>
+              <span class="index-track"><span class="index-bar" style="width:73.4%"></span></span>
+              <span class="index-value">124</span>
+            </div>
+            <div class="index-row" title="Consum: 145 (+45 % frente a Mercadona)">
+              <span class="index-name">Consum</span>
+              <span class="index-track"><span class="index-bar" style="width:85.8%"></span></span>
+              <span class="index-value">145</span>
+            </div>
+            <div class="index-row" title="Carrefour: 169 (+69 % frente a Mercadona)">
+              <span class="index-name">Carrefour</span>
+              <span class="index-track"><span class="index-bar" style="width:100%"></span></span>
+              <span class="index-value">169</span>
+            </div>
+            <figcaption>Mediana del precio por kg, litro o unidad en cada categoría. Compara lo típico de cada categoría, no el mismo artículo.</figcaption>
+          </figure>
+        </div>
+        <div class="tag-row small">
+          <span class="tag">Python (pandas)</span>
+          <span class="tag">Web scraping</span>
+          <span class="tag">Naive Bayes</span>
+          <span class="tag">Power BI</span>
+          <span class="tag">DAX</span>
+          <span class="tag">TypeScript</span>
+        </div>
+        <div class="stat-strip">
+          <div><strong>59.896</strong><small>productos</small></div>
+          <div><strong>70.285</strong><small>precios</small></div>
+          <div><strong>4</strong><small>cadenas</small></div>
+          <div><strong>96–100&nbsp;%</strong><small>acierto de la categorización</small></div>
+        </div>
+        <p class="stat-note">Trabajo académico (Escuela PontIA), sin relación con las empresas analizadas.</p>
+      </article>
 
       <article class="project-card project-card-wide reveal" id="proyecto-partes">
         <div class="project-top">
@@ -220,7 +293,7 @@
         </div>
       </article>
 
-      <article class="project-card reveal" id="proyecto-sql">
+      <article class="project-card project-card-wide reveal" id="proyecto-sql">
         <div class="project-top">
           <span class="project-icon">🗃️</span>
           <div class="project-links">
@@ -229,15 +302,19 @@
           </div>
         </div>
         <h3>Portfolio de Analítica SQL + Power BI</h3>
+        <div class="project-split">
+          <div class="project-split-text">
         <p>
           Tienda online en MySQL (consultas de negocio: RFM, cohortes, márgenes) llevada a un
           modelo de Power BI con drillthrough. Cada segmento RFM lleva una <strong>acción de
           negocio concreta</strong> —no solo una etiqueta— hasta el cliente individual.
         </p>
+          </div>
         <figure class="project-shot">
           <img src="assets/sql-powerbi-detalle-rfm.png" alt="Detalle de clientes por segmento RFM en Power BI, con puntuaciones R/F/M y acción sugerida por cliente" loading="lazy">
           <figcaption>Detalle por segmento: puntuación R/F/M y acción sugerida por cliente.</figcaption>
         </figure>
+        </div>
         <div class="tag-row small">
           <span class="tag">MySQL</span>
           <span class="tag">Funciones de ventana</span>
@@ -253,24 +330,6 @@
           <div><strong>2,2%</strong><small>devolución</small></div>
         </div>
         <p class="stat-note">Datos sintéticos. Validados dos veces: SQL y el modelo Power BI (DAX) coinciden exactamente.</p>
-      </article>
-
-      <article class="project-card project-card-progress reveal">
-        <div class="project-top">
-          <span class="project-icon">💼</span>
-          <span class="status-pill">En curso</span>
-        </div>
-        <h3>Análisis del mercado laboral tech</h3>
-        <p>
-          Proyecto end-to-end: extracción con Python → limpieza y unión de tablas →
-          transformación en Power Query → análisis de tendencias en puestos tech.
-          Se publicará al cerrar el análisis.
-        </p>
-        <div class="tag-row small">
-          <span class="tag">Python</span>
-          <span class="tag">Power Query</span>
-          <span class="tag">MCP</span>
-        </div>
       </article>
 
     </div>
@@ -355,9 +414,11 @@
       <div class="timeline-item timeline-edu reveal">
         <div class="timeline-dot"></div>
         <div class="timeline-content">
-          <span class="timeline-date">Finalización prevista: dic. 2026</span>
+          <span class="timeline-date">2026</span>
           <h3>Máster en Data Analytics</h3>
           <p class="timeline-org">Escuela PontIA</p>
+          <p>Proyecto final: <strong>Proyecto Júpiter</strong>, benchmarking de precio, surtido y marca
+            propia de Mercadona frente a Carrefour, Dia y Consum (<a href="#proyecto-jupiter">ver proyecto</a>).</p>
         </div>
       </div>
 

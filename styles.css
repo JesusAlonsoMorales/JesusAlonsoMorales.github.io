@@ -325,3 +325,23 @@ section{position:relative}
   .about-cards{grid-template-columns:1fr}
   .contact-social{gap:18px;flex-direction:column}
 }
+
+/* ===== Proyecto destacado: layout en dos columnas e índice de precios ===== */
+.project-split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:26px;align-items:start}
+.project-split-text{display:flex;flex-direction:column;gap:14px}
+@media (max-width:820px){.project-split{grid-template-columns:1fr}}
+.status-pill-done{color:var(--accent);border-color:var(--accent-dim)}
+.index-chart{
+  border:1px solid var(--border);border-radius:12px;background:var(--bg-alt);
+  padding:18px 18px 14px;display:flex;flex-direction:column;gap:12px;
+}
+.index-chart-title{font-family:var(--font-display);font-weight:600;font-size:.95rem;color:var(--text)}
+.index-chart-title span{display:block;font-family:var(--font-mono);font-weight:400;font-size:.72rem;color:var(--text-faint)}
+.index-row{display:grid;grid-template-columns:78px 1fr 34px;align-items:center;gap:10px;padding:2px 0}
+.index-name{font-size:.82rem;color:var(--text-dim)}
+.index-value{font-family:var(--font-mono);font-size:.82rem;color:var(--text);text-align:right}
+.index-track{display:block;height:14px}
+.index-bar{display:block;height:100%;background:var(--accent);border-radius:0 4px 4px 0;transition:filter .2s}
+.index-bar-base{background:var(--text-faint)}
+.index-row:hover .index-bar{filter:brightness(1.15)}
+.index-chart figcaption{font-size:.74rem;color:var(--text-faint);border-top:1px solid var(--border);padding-top:10px}
