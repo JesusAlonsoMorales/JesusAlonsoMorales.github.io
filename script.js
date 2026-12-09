@@ -49,58 +49,20 @@ const revealObserver = new IntersectionObserver((entries) => {
 }, { threshold: 0.15 });
 revealEls.forEach(el => revealObserver.observe(el));
 
-// Typed text effect in hero
+// Frase de la portada: rota frases completas con un fundido suave
+// (nunca se ve una palabra a medio escribir).
 const phrases = ['datos en decisiones.', 'números en negocio.', 'hojas de cálculo en modelos.', 'reporting en automatización.'];
 const typedEl = document.getElementById('typed');
-const typedWrap = document.querySelector('.typed-wrap');
-let phraseIndex = 0, charIndex = 0, deleting = false;
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let phraseIndex = 0;
 
-// Reserva el ancho de la frase más larga para que el texto de abajo no salte
-// al cambiar de frase.
-function setTypedWidth() {
-  const cs = getComputedStyle(typedEl);
-  const measurer = document.createElement('span');
-  measurer.style.position = 'absolute';
-  measurer.style.visibility = 'hidden';
-  measurer.style.whiteSpace = 'nowrap';
-  measurer.style.fontFamily = cs.fontFamily;
-  measurer.style.fontSize = cs.fontSize;
-  measurer.style.fontWeight = cs.fontWeight;
-  measurer.style.letterSpacing = cs.letterSpacing;
-  document.body.appendChild(measurer);
-  let max = 0;
-  phrases.forEach(p => {
-    measurer.textContent = p;
-    max = Math.max(max, measurer.getBoundingClientRect().width);
-  });
-  document.body.removeChild(measurer);
-  typedWrap.style.minWidth = Math.ceil(max) + 'px';
-}
-setTypedWidth();
-let typedResizeTimer;
-window.addEventListener('resize', () => {
-  clearTimeout(typedResizeTimer);
-  typedResizeTimer = setTimeout(setTypedWidth, 150);
-});
-
-function typeLoop() {
-  const current = phrases[phraseIndex];
-  if (!deleting) {
-    charIndex++;
-    typedEl.textContent = current.slice(0, charIndex);
-    if (charIndex === current.length) {
-      deleting = true;
-      setTimeout(typeLoop, 1600);
-      return;
-    }
-  } else {
-    charIndex--;
-    typedEl.textContent = current.slice(0, charIndex);
-    if (charIndex === 0) {
-      deleting = false;
+if (!reduceMotion) {
+  setInterval(() => {
+    typedEl.classList.add('is-out');
+    setTimeout(() => {
       phraseIndex = (phraseIndex + 1) % phrases.length;
-    }
-  }
-  setTimeout(typeLoop, deleting ? 35 : 60);
+      typedEl.textContent = phrases[phraseIndex];
+      typedEl.classList.remove('is-out');
+    }, 450);
+  }, 3200);
 }
-typeLoop();

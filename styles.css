@@ -96,9 +96,14 @@ section{position:relative}
   margin-bottom:26px;
 }
 .hero-title .highlight{color:var(--accent)}
-.typed-wrap{color:var(--accent-2);font-style:italic;white-space:nowrap;display:inline-block;vertical-align:top}
-.cursor{display:inline-block;color:var(--accent);font-style:normal;font-weight:300;animation:blink 1s step-start infinite}
-@keyframes blink{50%{opacity:0}}
+.hero-tagline{
+  font-family:var(--font-display);font-weight:500;
+  font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.25;color:var(--text);
+  margin:-8px 0 26px;min-height:1.25em;
+}
+@media (max-width:640px){.hero-tagline{min-height:2.5em}}
+.typed-wrap{color:var(--accent-2);font-style:italic;transition:opacity .45s ease}
+.typed-wrap.is-out{opacity:0}
 
 .hero-sub{color:var(--text-dim);font-size:1.05rem;max-width:540px;margin-bottom:36px}
 
@@ -136,6 +141,7 @@ section{position:relative}
 @keyframes appear{to{opacity:1}}
 .chart-kpis{display:flex;gap:32px;border-top:1px solid var(--border);padding-top:16px}
 .chart-kpis strong{display:block;font-family:var(--font-display);font-weight:500;font-size:1.7rem;line-height:1.1;color:var(--accent)}
+.chart-kpis .approx{font-family:var(--font-body);font-size:.8em;font-weight:400;margin-right:4px;vertical-align:.08em}
 .chart-kpis small{color:var(--text-faint);font-size:.74rem}
 
 .scroll-cue{
@@ -305,8 +311,6 @@ section{position:relative}
   .about-cards{grid-template-columns:1fr}
   .contact-social{gap:18px;flex-direction:column}
   .project-card{padding:22px}
-  /* La frase animada puede ocupar dos líneas en móvil: reservamos el alto para que no salte */
-  .typed-wrap{display:block;min-width:0!important;white-space:normal;min-height:2.16em}
 }
 
 /* ===== Proyecto destacado: layout en dos columnas e índice de precios ===== */
