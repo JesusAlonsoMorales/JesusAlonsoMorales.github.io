@@ -20,21 +20,20 @@
 <meta name="twitter:description" content="Convierto datos en decisiones: control de gestión, modelado y automatización aplicados a negocio.">
 <meta name="twitter:image" content="https://jesusalonsomorales.github.io/assets/og-image.png">
 
-<link rel="icon" href="data:,">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<meta name="theme-color" content="#141414">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<div class="noise"></div>
-<div class="grid-bg"></div>
-
 <div class="progress-bar" id="progressBar"></div>
 
 <header class="nav" id="nav">
-  <a href="#inicio" class="nav-brand">JA<span class="dot">.</span></a>
+  <a href="#inicio" class="nav-brand" aria-label="Inicio · Jesús Alonso"><img src="assets/favicon.png" alt="" width="38" height="38"></a>
   <nav class="nav-links" id="navLinks">
     <a href="#inicio" class="nav-link active" data-section="inicio">Inicio</a>
     <a href="#sobre-mi" class="nav-link" data-section="sobre-mi">Sobre mí</a>
@@ -53,7 +52,7 @@
   <!-- ===== HERO ===== -->
   <section id="inicio" class="hero">
     <div class="hero-inner">
-      <p class="eyebrow reveal">📍 Data Analyst · Business Intelligence · Control de Gestión</p>
+      <p class="eyebrow reveal">Data Analyst · Business Intelligence · Control de Gestión</p>
       <h1 class="hero-title reveal">
         Hola, soy <span class="highlight">Jesús Alonso</span>.<br>
         Convierto <span class="typed-wrap"><span id="typed"></span><span class="cursor">|</span></span>
@@ -74,20 +73,20 @@
     <div class="hero-visual reveal" aria-hidden="true">
       <div class="chart-card">
         <div class="chart-card-head">
-          <span class="chart-dot"></span>
-          <span class="chart-dot"></span>
-          <span class="chart-dot"></span>
-          <span class="chart-title">kpi_dashboard.pbix</span>
+          <span class="chart-title">Datos con criterio de negocio</span>
         </div>
-        <svg viewBox="0 0 320 160" class="chart-svg">
-          <polyline class="chart-line" points="0,120 40,100 80,110 120,70 160,85 200,40 240,55 280,20 320,35" />
-          <polyline class="chart-area" points="0,120 40,100 80,110 120,70 160,85 200,40 240,55 280,20 320,35 320,160 0,160" />
+        <svg viewBox="0 0 320 150" class="chart-svg">
+          <defs>
+            <linearGradient id="goldFade" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#b89b5e" stop-opacity="0.05" />
+              <stop offset="0.5" stop-color="#b89b5e" stop-opacity="0.45" />
+              <stop offset="1" stop-color="#b89b5e" stop-opacity="1" />
+            </linearGradient>
+          </defs>
+          <polyline class="chart-line" points="0,132 36,124 66,128 98,110 128,115 160,94 190,99 222,72 252,78 282,46 304,38" />
+          <circle class="chart-end" cx="304" cy="38" r="3.5" />
+          <circle class="chart-ring" cx="304" cy="38" r="9" />
         </svg>
-        <div class="chart-bars">
-          <span style="height:40%"></span><span style="height:65%"></span><span style="height:35%"></span>
-          <span style="height:80%"></span><span style="height:55%"></span><span style="height:95%"></span>
-          <span style="height:70%"></span>
-        </div>
         <div class="chart-kpis">
           <div><strong>100M€</strong><small>Plan Operativo anual</small></div>
           <div><strong>~10 h</strong><small>ahorradas por semana</small></div>
@@ -126,23 +125,19 @@
 
       <div class="about-cards reveal">
         <div class="mini-card">
-          <span class="mini-icon">🧭</span>
-          <h3>Lectura de negocio</h3>
+                    <h3>Lectura de negocio</h3>
           <p>Sé qué pregunta hay detrás de cada informe.</p>
         </div>
         <div class="mini-card">
-          <span class="mini-icon">📈</span>
-          <h3>Análisis de KPIs</h3>
+                    <h3>Análisis de KPIs</h3>
           <p>Desviaciones y tendencias sobre datos financieros y operativos.</p>
         </div>
         <div class="mini-card">
-          <span class="mini-icon">⚙️</span>
-          <h3>Modelado y automatización</h3>
+                    <h3>Modelado y automatización</h3>
           <p>Procesos de reporting que se sostienen en el tiempo.</p>
         </div>
         <div class="mini-card">
-          <span class="mini-icon">🔍</span>
-          <h3>Traducción de requisitos</h3>
+                    <h3>Traducción de requisitos</h3>
           <p>De un requisito ambiguo a un modelo de datos sólido.</p>
         </div>
       </div>
@@ -184,7 +179,7 @@
 
       <article class="project-card project-card-wide reveal" id="proyecto-jupiter">
         <div class="project-top">
-          <span class="project-icon">🛒</span>
+          <span class="project-index">01</span>
           <div class="project-links">
             <span class="status-pill status-pill-done">Proyecto final de máster · 2026</span>
             <a href="https://github.com/JesusAlonsoMorales/proyecto-jupiter-mercadona/blob/main/docs/Informe_ejecutivo_Mercadona.pdf" target="_blank" rel="noopener" class="icon-link" title="Informe ejecutivo (PDF, 5 páginas)">Informe ejecutivo</a>
@@ -263,7 +258,7 @@
 
       <article class="project-card project-card-wide reveal" id="proyecto-partes">
         <div class="project-top">
-          <span class="project-icon">🧾</span>
+          <span class="project-index">02</span>
           <div class="project-links">
             <a href="https://github.com/JesusAlonsoMorales/Automatizacion-partes-de-trabajo" target="_blank" rel="noopener" class="icon-link" title="Ver repositorio">Código</a>
             <a href="https://jesusalonsomorales.github.io/Automatizacion-partes-de-trabajo/" target="_blank" rel="noopener" class="icon-link icon-link-primary" title="Abrir a pantalla completa">Pantalla completa ↗</a>
@@ -291,8 +286,7 @@
         </div>
         <div class="live-embed">
           <div class="live-embed-head">
-            <span class="chart-dot"></span><span class="chart-dot"></span><span class="chart-dot"></span>
-            <span class="chart-title">panel en vivo · filtrable</span>
+            <span class="chart-title">Panel en vivo · filtrable</span>
           </div>
           <iframe
             src="https://jesusalonsomorales.github.io/Automatizacion-partes-de-trabajo/"
@@ -304,7 +298,7 @@
 
       <article class="project-card project-card-wide reveal" id="proyecto-sql">
         <div class="project-top">
-          <span class="project-icon">🗃️</span>
+          <span class="project-index">03</span>
           <div class="project-links">
             <a href="https://github.com/JesusAlonsoMorales/sql-ecommerce-analytics" target="_blank" rel="noopener" class="icon-link" title="Ver repositorio">Código</a>
             <a href="https://raw.githubusercontent.com/JesusAlonsoMorales/sql-ecommerce-analytics/master/PowerBi/An%C3%A1lisis_tienda.pbix" class="icon-link icon-link-primary" title="Descargar el informe de Power BI" download>Descargar .pbix ↓</a>
@@ -462,7 +456,7 @@
         ¿Buscas un perfil que una negocio y datos? Escríbeme, con gusto lo hablamos.
       </p>
       <div class="contact-actions">
-        <a href="mailto:chus_alonsomorales@hotmail.com" class="btn btn-primary">✉️ chus_alonsomorales@hotmail.com</a>
+        <a href="mailto:chus_alonsomorales@hotmail.com" class="btn btn-primary btn-lower">chus_alonsomorales@hotmail.com</a>
         <a href="assets/CV-Jesus-Alonso.pdf" class="btn btn-ghost" download>Descargar CV ↓</a>
       </div>
       <div class="contact-social">
