@@ -159,6 +159,9 @@
       </div>
       <p class="stack-label">También he trabajado con</p>
       <div class="tag-row">
+        <span class="tag">n8n</span>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">Docker</span>
         <span class="tag">Tableau</span>
         <span class="tag">SAP</span>
         <span class="tag">Oracle Primavera P6</span>
@@ -193,18 +196,9 @@
         <div class="project-split">
           <div class="project-split-text">
             <p>
-              Proyecto final del Máster en Data Analytics, en equipo de 4. Mercadona sospecha que su
-              subida de precios le hace perder clientes: comparamos <strong>precio, surtido y marca
-              propia</strong> frente a Carrefour, Dia y Consum (histórico 2021-22 y datos propios de
-              2026) para responder a 9 preguntas de negocio.
-            </p>
-            <p>
-              <strong>Mi parte:</strong> lideré el web scraping de Carrefour, la limpieza (7.248 precios
-              y unidades corregidos) y la <strong>categorización común</strong> entre cadenas: una cascada
-              de reglas con un clasificador Naive Bayes y umbrales validados, con un 96–100&nbsp;% de
-              acierto en una muestra revisada a mano. También las medidas DAX, comprobadas contra Python,
-              y la app «Haz tu compra»: un <strong>visual propio de Power BI en TypeScript</strong> que
-              calcula una cesta en las cuatro cadenas.
+              ¿Pierde clientes Mercadona por subir precios? Comparamos <strong>precio, surtido y marca
+              propia</strong> con Carrefour, Dia y Consum para responder a 9 preguntas de negocio, en
+              equipo de 4.
             </p>
             <p>
               <strong>Conclusión:</strong> el precio no explica la fuga de clientes. Mercadona es la más
@@ -212,10 +206,20 @@
               Consum y en un surtido más corto.
             </p>
             <p>
-              <strong>Valoración:</strong> calificación final de <strong>10/10</strong>. El tribunal de
-              PontIA lo definió como un «proyecto de sobresaliente, riguroso, bien integrado y con gran
-              valor técnico».
+              <strong>Valoración:</strong> 10/10. El tribunal de PontIA lo definió como un «proyecto de
+              sobresaliente, riguroso, bien integrado y con gran valor técnico».
             </p>
+            <details class="project-more">
+              <summary>Mi parte en el proyecto</summary>
+              <ul>
+                <li>Web scraping de Carrefour y limpieza: 7.248 precios y unidades corregidos.</li>
+                <li>Categorización común entre cadenas con reglas y un clasificador Naive Bayes: 96–100&nbsp;%
+                  de acierto en una muestra revisada a mano.</li>
+                <li>Medidas DAX, comprobadas contra Python.</li>
+                <li>App «Haz tu compra»: visual propio de Power BI en TypeScript que calcula una cesta en
+                  las cuatro cadenas.</li>
+              </ul>
+            </details>
           </div>
           <figure class="index-chart" aria-label="Índice de precios de septiembre de 2026, Mercadona = 100">
             <p class="index-chart-title">Índice de precios · sep. 2026 <span>Mercadona = 100</span></p>
@@ -263,9 +267,45 @@
         <p class="stat-note">Las medidas DAX se pueden consultar en el modelo de Power BI, dentro de la carpeta PowerBI del repositorio. Trabajo académico (Escuela PontIA), sin relación con las empresas analizadas.</p>
       </article>
 
-      <article class="project-card project-card-wide reveal" id="proyecto-partes">
+      <article class="project-card project-card-wide reveal" id="proyecto-agente">
         <div class="project-top">
           <span class="project-index">02</span>
+          <div class="project-links">
+            <span class="status-pill status-pill-done">Ampliación propia</span>
+            <a href="https://github.com/JesusAlonsoMorales/agente-ia-powerbi-precios/blob/main/video/demo_bot_precios_v2.mp4" target="_blank" rel="noopener" class="icon-link" title="Vídeo de demostración del agente de Telegram">Vídeo</a>
+            <a href="https://github.com/JesusAlonsoMorales/agente-ia-powerbi-precios" target="_blank" rel="noopener" class="icon-link icon-link-primary" title="Ver repositorio">Código ↗</a>
+          </div>
+        </div>
+        <h3>Agente de IA y automatizaciones en n8n</h3>
+        <p>
+          Sobre el modelo del Proyecto Júpiter he añadido un agente con el que se
+          <strong>conversa con los datos</strong> y que avisa cuando algo cambia. Acerca el modelo a quien
+          no trabaja con Power BI o solo necesita una consulta rápida.
+        </p>
+        <ul class="project-points">
+          <li><strong>Informe automático.</strong> Cuando entran datos nuevos, recalcula las medidas en SQL,
+            las valida y envía un PDF ejecutivo por correo.</li>
+          <li><strong>Agente en Telegram.</strong> Responde preguntas en lenguaje natural con consultas SQL de
+            solo lectura.</li>
+          <li><strong>Alertas.</strong> Avisan cuando el índice de precios de una cadena o categoría varía un
+            10&nbsp;% o más.</li>
+        </ul>
+        <figure class="project-shot">
+          <img src="assets/agente-n8n-flujo.jpg" alt="Flujo de n8n del informe automático: carga de datos, medidas en SQL, validación, redacción con Claude, PDF, cesta y alertas" loading="lazy">
+          <figcaption>Flujo del informe en n8n. Las cifras las calcula SQL; la IA solo las redacta.</figcaption>
+        </figure>
+        <div class="tag-row small">
+          <span class="tag">n8n</span>
+          <span class="tag">Claude</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">Docker</span>
+          <span class="tag">Telegram</span>
+        </div>
+      </article>
+
+      <article class="project-card project-card-wide reveal" id="proyecto-partes">
+        <div class="project-top">
+          <span class="project-index">03</span>
           <div class="project-links">
             <a href="https://github.com/JesusAlonsoMorales/Automatizacion-partes-de-trabajo" target="_blank" rel="noopener" class="icon-link" title="Ver repositorio">Código</a>
             <a href="https://jesusalonsomorales.github.io/Automatizacion-partes-de-trabajo/" target="_blank" rel="noopener" class="icon-link icon-link-primary" title="Abrir a pantalla completa">Pantalla completa ↗</a>
@@ -305,7 +345,7 @@
 
       <article class="project-card project-card-wide reveal" id="proyecto-sql">
         <div class="project-top">
-          <span class="project-index">03</span>
+          <span class="project-index">04</span>
           <div class="project-links">
             <a href="https://github.com/JesusAlonsoMorales/sql-ecommerce-analytics" target="_blank" rel="noopener" class="icon-link" title="Ver repositorio">Código</a>
             <a href="https://raw.githubusercontent.com/JesusAlonsoMorales/sql-ecommerce-analytics/master/PowerBi/An%C3%A1lisis_tienda.pbix" class="icon-link icon-link-primary" title="Descargar el informe de Power BI" download>Descargar .pbix ↓</a>
@@ -360,7 +400,7 @@
       <div class="timeline-item reveal">
         <div class="timeline-dot"></div>
         <div class="timeline-content">
-          <span class="timeline-date">Oct. 2024 — Sep. 2026</span>
+          <span class="timeline-date">Oct. 2024 — Dic. 2026</span>
           <h3>Control de Gestión</h3>
           <p class="timeline-org">SUMO, Servicios y Suministros</p>
           <p><strong>Control de gestión</strong> de la compañía: seguimiento de facturación, coste de
@@ -424,7 +464,7 @@
       <div class="timeline-item timeline-edu reveal">
         <div class="timeline-dot"></div>
         <div class="timeline-content">
-          <span class="timeline-date">2026</span>
+          <span class="timeline-date">Dic. 2026</span>
           <h3>Máster en Data Analytics</h3>
           <p class="timeline-org">Escuela PontIA</p>
           <p>Proyecto final: <strong>Proyecto Júpiter</strong>, benchmarking de precio, surtido y marca
